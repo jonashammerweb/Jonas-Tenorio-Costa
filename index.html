@@ -39,7 +39,12 @@
     nav ul a { color: var(--muted); font-size: .95rem; }
     nav ul a:hover { color: var(--text); text-decoration: none; }
 
-    .hero { padding: 120px 0 100px; }
+    .hero { padding: 120px 24px 100px; display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+    .avatar {
+      width: 240px; height: 240px; flex-shrink: 0;
+      border-radius: 50%; object-fit: cover;
+      border: 4px solid var(--accent);
+    }
     .hero .tag { color: var(--accent); font-weight: 600; margin-bottom: 12px; }
     .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 20px; }
     .hero p { color: var(--muted); font-size: 1.15rem; max-width: 560px; margin-bottom: 32px; }
@@ -74,7 +79,8 @@
 
     @media (max-width: 600px) {
       nav ul { gap: 14px; }
-      .hero { padding: 80px 0 60px; }
+      .hero { padding: 60px 24px; flex-direction: column-reverse; align-items: flex-start; }
+      .avatar { width: 150px; height: 150px; }
       .btn.ghost { margin-left: 0; margin-top: 10px; }
     }
   </style>
@@ -86,7 +92,7 @@
       <a href="#" class="logo">JTC</a>
       <ul>
         <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#servicos">Serviços</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
     </nav>
@@ -95,45 +101,53 @@
   <main>
     <!-- HERO: edite o título e a descrição -->
     <div class="hero container">
-      <p class="tag">Olá, eu sou</p>
-      <h1>Jonas Tenorio Costa</h1>
-      <p>Desenvolvedor web. Crio sites e aplicações simples, rápidos e bem feitos.</p>
-      <a href="#contato" class="btn">Fale comigo</a>
-      <a href="#projetos" class="btn ghost">Ver projetos</a>
+      <div class="hero-text">
+        <p class="tag">Olá, eu sou</p>
+        <h1>Jonas Tenorio Costa</h1>
+        <p>Desenvolvedor PHP júnior com experiência em Laravel. Crio projetos web completos, de sistemas sob medida a sites institucionais e landing pages.</p>
+        <a href="#contato" class="btn">Fale comigo</a>
+        <a href="#servicos" class="btn ghost">O que eu faço</a>
+      </div>
+      <!-- FOTO: coloque sua foto na pasta com o nome foto.jpg -->
+      <img src="foto.jpg" alt="Foto de Jonas Tenorio Costa" class="avatar" onerror="this.remove()">
     </div>
 
     <!-- SOBRE: conte um pouco da sua história -->
     <section id="sobre">
       <div class="container">
         <h2>Sobre mim</h2>
-        <p>Escreva aqui um pequeno resumo sobre você: de onde é, o que faz, há quanto tempo trabalha com isso e o que gosta de construir.</p>
-        <p>Um segundo parágrafo pode falar dos seus objetivos ou do tipo de projeto que você procura.</p>
+        <p>Sou desenvolvedor PHP júnior com experiência em Laravel. Desenvolvo projetos web completos, desde sistemas sob medida até sites institucionais e landing pages.</p>
+        <p>Também faço o recorte e a codificação de layouts em HTML e CSS, com foco em entregar soluções eficientes e bem estruturadas.</p>
         <div class="skills">
+          <span>PHP</span>
+          <span>Laravel</span>
           <span>HTML</span>
           <span>CSS</span>
-          <span>JavaScript</span>
-          <span>PHP</span>
           <span>Git</span>
         </div>
       </div>
     </section>
 
-    <!-- PROJETOS: troque pelos seus projetos reais -->
-    <section id="projetos">
+    <!-- SERVIÇOS -->
+    <section id="servicos">
       <div class="container">
-        <h2>Projetos</h2>
+        <h2>O que eu faço</h2>
         <div class="cards">
           <div class="card">
-            <h3>Projeto 1</h3>
-            <p>Descrição curta do projeto e da tecnologia usada.</p>
+            <h3>Sistemas sob medida</h3>
+            <p>Aplicações web em PHP e Laravel feitas para a necessidade do seu negócio.</p>
           </div>
           <div class="card">
-            <h3>Projeto 2</h3>
-            <p>Descrição curta do projeto e da tecnologia usada.</p>
+            <h3>Sites institucionais</h3>
+            <p>Sites para apresentar sua empresa, seus serviços e facilitar o contato com clientes.</p>
           </div>
           <div class="card">
-            <h3>Esta página</h3>
-            <p>Landing page pessoal hospedada gratuitamente no GitHub Pages.</p>
+            <h3>Landing pages</h3>
+            <p>Páginas focadas em conversão para campanhas, produtos e captação de contatos.</p>
+          </div>
+          <div class="card">
+            <h3>Recorte de layouts</h3>
+            <p>Transformo layouts em HTML e CSS fiéis ao design, organizados e responsivos.</p>
           </div>
         </div>
       </div>
