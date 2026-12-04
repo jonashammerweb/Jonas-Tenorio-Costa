@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0f1115"/>
+  <g fill="none" stroke="#f2a541" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- barra do π / topo do T -->
+    <path d="M13 19 H51"/>
+    <!-- perna esquerda: J -->
+    <path d="M25 19 V39 Q25 48 16 48"/>
+    <!-- perna direita: haste do T -->
+    <path d="M40 19 V41 Q40 48 47 48"/>
+  </g>
+</svg>
